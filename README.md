@@ -62,6 +62,7 @@ A ready-made system with PGGB-Audio-Link (PAL) built in. Write the image to a mi
 
 - Raspberry Pi 5: [pal-os-rpi5.img.xz](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi5.img.xz) (checksum: [pal-os-rpi5-sha256.txt](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi5-sha256.txt))
 - Raspberry Pi 4: [pal-os-rpi4.img.xz](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4.img.xz) (checksum: [pal-os-rpi4-sha256.txt](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4-sha256.txt))
+- Raspberry Pi Compute Module 4, such as the LHY RPi Pro: [pal-os-rpi4-cm4.img.xz](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4-cm4.img.xz) (checksum: [pal-os-rpi4-cm4-sha256.txt](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4-cm4-sha256.txt)). This image is PAL OS 9.1.50 with Compute Module 4 support added, and it also starts on a Raspberry Pi 4.
 
 ## Other downloads
 
