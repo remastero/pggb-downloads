@@ -1,6 +1,6 @@
 # PGGB downloads
 
-**Current version: PGGB 9.1.47**
+**Current version: PGGB 9.2.42**
 
 Each link below downloads the newest version.
 
@@ -12,16 +12,13 @@ Each link below downloads the newest version.
 
 ### Mac
 
-- Apple Silicon: [PGGB-Mac-Apple-Silicon.pkg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Mac-Apple-Silicon.pkg)
-- Intel: [PGGB-Mac-Intel.pkg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Mac-Intel.pkg) (please read the note below first)
+- Apple Silicon and Intel: [PGGB-Mac.pkg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Mac.pkg) (on Intel, please read the note below first)
 
 > **Before you download for Intel Mac**
 >
 > Live and Offline processing are slower on Intel Macs than on Apple Silicon. Try PGGB on your computer first to see whether it meets your needs.
 >
-> Live outputs PCM only. DSD files can still play in Bypass or be converted to PCM. Offline can still create DSD files.
->
-> If you have an Apple Silicon Mac, choose the Apple Silicon installer. The Intel version runs through Rosetta and keeps the same performance and Live output limitations.
+> Live outputs PCM only. DSD files can still play in Bit-perfect mode or be converted to PCM. Offline can still create DSD files.
 >
 > Try PGGB free for 30 days, with no credit card needed. Free Lite remains available afterwards.
 
@@ -33,13 +30,13 @@ Install the endpoint on the computer connected to your DAC. Choose its operating
 
 ### Windows
 
-- Installer: [PGGB-Audio-Link-Windows-Setup.exe](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Audio-Link-Windows-Setup.exe)
-- Command-line endpoint with starter (.zip): [PGGB-Audio-Link-Windows-Portable.zip](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Audio-Link-Windows-Portable.zip). Extract both files into one folder, then open `Start-PGGB-Audio-Link.bat`.
-- Command-line endpoint only (.exe, optional): [PGGB-Audio-Link-Windows-Portable.exe](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Audio-Link-Windows-Portable.exe). Use this if you manage startup and firewall access yourself.
+- Installer: [PGGB-Windows-Setup.exe](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Windows-Setup.exe). Choose **PGGB-Audio-Link only** to install just the endpoint.
+- PGGB-Audio-Link Lite (ASIO only): [PGGB-Audio-Link-Lite-Windows.exe](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Audio-Link-Lite-Windows.exe). Run it without installing it. In PGGB, enter the PC’s address under Settings → Live → Output devices → Network Devices → PAL.
 
 ### Mac
 
-- Apple Silicon and Intel (.pkg): [PGGB-Audio-Link-Mac.pkg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Audio-Link-Mac.pkg)
+- Apple Silicon and Intel: [PGGB-Mac.pkg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Mac.pkg). At **Installation Type**, uncheck **PGGB V9** and leave **PGGB-Audio-Link endpoint** checked to install just the endpoint.
+- PGGB-Audio-Link Lite: [PGGB-Audio-Link-Lite-Mac.dmg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Audio-Link-Lite-Mac.dmg). Open the disk image. Drag **PGGB-Audio-Link Lite** to Applications and open it there. In PGGB, enter the Mac’s address under Settings → Live → Output devices → Network Devices → PAL.
 
 ### Debian, Ubuntu and Raspberry Pi OS
 
@@ -61,21 +58,11 @@ Install the endpoint on the computer connected to your DAC. Choose its operating
 A ready-made system with PGGB-Audio-Link (PAL) built in. Write the image to a microSD card with Raspberry Pi Imager. The optional checksum file lets you check that the download is intact.
 
 - Raspberry Pi 5: [pal-os-rpi5.img.xz](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi5.img.xz) (checksum: [pal-os-rpi5-sha256.txt](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi5-sha256.txt))
-- Raspberry Pi 4: [pal-os-rpi4.img.xz](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4.img.xz) (checksum: [pal-os-rpi4-sha256.txt](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4-sha256.txt))
-- Raspberry Pi Compute Module 4, such as the LHY RPi Pro or the Holo Audio Red network streamer: [pal-os-rpi4-cm4.img.xz](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4-cm4.img.xz) (checksum: [pal-os-rpi4-cm4-sha256.txt](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4-cm4-sha256.txt)). This image is PAL OS 9.1.50 with Compute Module 4 support added, and it also starts on a Raspberry Pi 4.
+- Raspberry Pi 4, Pi 400 and Compute Module 4, including the LHY RPi Pro and the Holo Audio Red: [pal-os-rpi4.img.xz](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4.img.xz) (checksum: [pal-os-rpi4-sha256.txt](https://github.com/remastero/pggb-downloads/releases/latest/download/pal-os-rpi4-sha256.txt))
 
-## Other downloads
+## Removing PGGB from a Mac
 
-### Mac disk images (.dmg)
-
-The same Mac app as a disk image: drag the apps into Applications, then install the optional PGGB Bridge driver by hand from the disk image. The .pkg installers above do all of this in one guided install.
-
-- Apple Silicon: [PGGB-Mac-Apple-Silicon.dmg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Mac-Apple-Silicon.dmg)
-- Intel: [PGGB-Mac-Intel.dmg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Mac-Intel.dmg) (the Intel Mac note above applies)
-
-### Removing PGGB from a Mac
-
-- [PGGB-Mac-Uninstall.pkg](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Mac-Uninstall.pkg) removes PGGB, PGGB Bridge, the PAL endpoint and Direct Ethernet for PGGB-Audio-Link from an Apple silicon or Intel Mac. Your settings, your license and your music stay.
+In Applications, open **Uninstall PGGB**. Confirm and enter an administrator password. This removes PGGB, PGGB Bridge, the PGGB-Audio-Link endpoint and Direct Ethernet for PGGB-Audio-Link. The uninstaller then removes itself. Your settings, your license and your music stay.
 
 ## About the "Source code" files
 
