@@ -1,6 +1,6 @@
 # PGGB downloads
 
-**Current version: PGGB 9.2.42**
+**Current version: PGGB 9.2.43**
 
 Each link below downloads the newest version.
 
@@ -31,7 +31,7 @@ Install the endpoint on the computer connected to your DAC. Choose its operating
 ### Windows
 
 - Installer: [PGGB-Windows-Setup.exe](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Windows-Setup.exe). Choose **PGGB-Audio-Link only** to install just the endpoint.
-- PGGB-Audio-Link Lite (ASIO only): [PGGB-Audio-Link-Lite-Windows.exe](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Audio-Link-Lite-Windows.exe). Run it without installing it. In PGGB, enter the PC’s address under Settings → Live → Output devices → Network Devices → PAL.
+- PGGB-Audio-Link Lite (ASIO, or Kernel Streaming with a text file): [PGGB-Audio-Link-Lite-Windows.exe](https://github.com/remastero/pggb-downloads/releases/latest/download/PGGB-Audio-Link-Lite-Windows.exe). Run it without installing it. In PGGB, enter the PC’s address under Settings → Live → Output devices → Network Devices → PAL.
 
 ### Mac
 
