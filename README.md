@@ -1,6 +1,6 @@
 # PGGB downloads
 
-**Current version: PGGB 9.2.43**
+**Current version: PGGB 9.2.47**
 
 Each link below downloads the newest version.
 
